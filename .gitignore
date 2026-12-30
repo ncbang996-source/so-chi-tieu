@@ -1,0 +1,4 @@
+# Không đưa số liệu chi tiêu lên kho công khai
+so-chi-tieu-*.json
+backup*.json
+*.csv
